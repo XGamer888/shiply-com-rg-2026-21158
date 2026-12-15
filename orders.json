@@ -1,0 +1,28 @@
+{
+  "RL481528024466": {
+    "status": "En attente de paiement",
+    "statusClass": "en_attente",
+    "sender": "Martin Hansen, Gertraudstraße 2, 94034 Passau-Hacklberg, Allemagne",
+    "receiver": "Lotfi Tahir, 94 Rue du Dahomey, 59200 Tourcoing, France",
+    "price": "3.000 €",
+    "description": "Fabricant : Honda<br>Modèle : ADV 350<br>Numéro de châssis : ZDCNF13A0NF010310<br>Première immatriculation : 11/2002<br>Kilométrage selon le précédent propriétaire : 35.740 km<br>Puissance : 21 kW (29 ch)<br>Cylindrée : 350 cm³<br>Couleur : Rouge<br><br>La scooter est entièrement fonctionnelle, sans chutes ni accidents.<br>Tous les papiers et clés sont inclus.",
+    "address": "Lotfi Tahir<br>94 Rue du Dahomey<br>59200 Tourcoing<br>France<br>Téléphone : +33 6 34010605",
+    "documents": [
+      { "name": "Bon de livraison", "url": "docs/Delivery_note.pdf" },
+      { "name": "Contrat de vente", "url": "docs/Purchase_Contract.pdf" },
+      { "name": "Facture", "url": "docs/Invoice.pdf" },
+      { "name": "Conditions générales", "url": "docs/Terms.pdf" }
+    ],
+    "orderDate": "15-12-2026",
+    "deliveryDate": "18-12-2026",
+    "pickup": { "street": "", "postal_code": "", "city": "", "country": "", "lat": "", "lng": "" },
+    "delivery": {
+      "street": "",
+      "postal_code": "",
+      "city": "",
+      "country": "",
+      "lat": "",
+      "lng": ""
+    }
+  }
+}
